@@ -4,7 +4,7 @@
 <div align="center">
 
 <a href="https://github.com/madhavasrinivasan">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+multi-tenant+SaaS+platforms;I+ship+RAG+pipelines+and+AI+chatbots;Next.js+%7C+FastAPI+%7C+PostgreSQL+%7C+AWS;Founding+Engineer+%40+Nutz+Technovation" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=720&lines=I+build+multi-tenant+SaaS+platforms;I+ship+RAG+pipelines+and+AI+chatbots;Next.js+%7C+FastAPI+%7C+PostgreSQL+%7C+AWS;Lead+Developer+%40+Nutz+Technovation" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -19,7 +19,7 @@
 
 ## 👋 About Me
 
-I'm a **Full Stack Engineer** who loves turning messy business problems into clean, scalable products. I'm a Founding Engineer at **[Nutz Technovation](https://nutz.in)**, where I help build **Comez**, a multi-tenant e-commerce SaaS platform, from the database schema all the way to the storefront.
+I'm a **Full Stack Engineer** who loves turning messy business problems into clean, scalable products. I'm a Lead Developer at **[Nutz Technovation](https://nutz.in)**, where I help build **Comez**, a multi-tenant e-commerce SaaS platform, from the database schema all the way to the storefront.
 
 I work across the whole stack: UI, APIs, data modelling, infrastructure and AI. What I care about most is **shipping things that actually work in production**.
 
