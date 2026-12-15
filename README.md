@@ -21,7 +21,7 @@
  
 <div align="center">
  
-<img src="./Gemini_Generated_Image (1).png" />
+<img src="./Gemini_Generated_Image (1).png" width="420" />
  
 </div>
  
