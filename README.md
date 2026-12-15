@@ -21,7 +21,7 @@
  
 <div align="center">
  
-<img src="https://cdn.symma.shop/Gemini_Generated_Image%20(1).png" width="420" alt="Wanted poster: Madhava Srinivasan" />
+<img src="./Gemini_Generated_Image (1).png" />
  
 </div>
  
